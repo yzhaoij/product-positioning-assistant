@@ -1,0 +1,186 @@
+{
+  "prediction_summary": {
+    "total_distinct_reviews": 200,
+    "abc_counts": {
+      "a": 62,
+      "b": 64,
+      "c": 74
+    },
+    "abc_pcts": {
+      "a": 31.0,
+      "b": 32.0,
+      "c": 37.0
+    },
+    "size_counts": {
+      "16_inch": 65,
+      "17_inch_plus": 36,
+      "15_6_inch": 9,
+      "up_to_15_inch": 16,
+      "none": 74
+    },
+    "size_pcts": {
+      "16_inch": 32.5,
+      "17_inch_plus": 18.0,
+      "15_6_inch": 4.5,
+      "up_to_15_inch": 8.0,
+      "none": 37.0
+    },
+    "explicit_16_count": 65,
+    "explicit_16_pct": 32.5,
+    "model_breakdown": [
+      {
+        "target_model": "Model_A_Standard_20L (max 15.0\")",
+        "total": 91,
+        "count_a": 8,
+        "pct_a": 8.79,
+        "count_b": 46,
+        "pct_b": 50.55,
+        "count_c": 37,
+        "pct_c": 40.66,
+        "count_16_inch": 19,
+        "pct_16_inch": 20.88
+      },
+      {
+        "target_model": "Model_B_Large_26L (max 16.0\")",
+        "total": 109,
+        "count_a": 54,
+        "pct_a": 49.54,
+        "count_b": 18,
+        "pct_b": 16.51,
+        "count_c": 37,
+        "pct_c": 33.94,
+        "count_16_inch": 46,
+        "pct_16_inch": 42.2
+      }
+    ]
+  },
+  "evaluation": {
+    "total_rows": 200,
+    "format_errors": {
+      "missing_rows": 0,
+      "invalid_abc": 0,
+      "invalid_size_need": 0,
+      "invalid_16_bool": 0
+    },
+    "summary_metrics": {
+      "step1_abc_accuracy_pct": 97.5,
+      "buyer_laptop_size_accuracy_pct": 97.5,
+      "is_16_inch_accuracy_pct": 99.0,
+      "joint_all_3_accuracy_pct": 97.5,
+      "correct_abc_count": 195,
+      "correct_size_count": 195,
+      "correct_16_count": 198,
+      "correct_all_3_count": 195,
+      "mismatch_count": 5
+    },
+    "model_breakdown": [
+      {
+        "target_model": "Model_A_Standard_20L (max 15.0\")",
+        "count": 91,
+        "abc_accuracy": 97.8,
+        "size_need_accuracy": 97.8,
+        "joint_exact_accuracy": 97.8,
+        "abc_errors": 2
+      },
+      {
+        "target_model": "Model_B_Large_26L (max 16.0\")",
+        "count": 109,
+        "abc_accuracy": 97.25,
+        "size_need_accuracy": 97.25,
+        "joint_exact_accuracy": 97.25,
+        "abc_errors": 3
+      }
+    ],
+    "abc_confusion_matrix": {
+      "a": {
+        "a": 62,
+        "b": 0,
+        "c": 0
+      },
+      "b": {
+        "a": 0,
+        "b": 64,
+        "c": 0
+      },
+      "c": {
+        "a": 4,
+        "b": 1,
+        "c": 69
+      }
+    },
+    "proportion_comparison": [
+      {
+        "metric_group": "step1_abc_label",
+        "label": "a",
+        "gt_count": 66,
+        "pred_count": 62,
+        "gt_pct": 33.0,
+        "pred_pct": 31.0,
+        "abs_pct_diff": 2.0
+      },
+      {
+        "metric_group": "step1_abc_label",
+        "label": "b",
+        "gt_count": 65,
+        "pred_count": 64,
+        "gt_pct": 32.5,
+        "pred_pct": 32.0,
+        "abs_pct_diff": 0.5
+      },
+      {
+        "metric_group": "step1_abc_label",
+        "label": "c",
+        "gt_count": 69,
+        "pred_count": 74,
+        "gt_pct": 34.5,
+        "pred_pct": 37.0,
+        "abs_pct_diff": 2.5
+      },
+      {
+        "metric_group": "buyer_laptop_size_need",
+        "label": "16_inch",
+        "gt_count": 67,
+        "pred_count": 65,
+        "gt_pct": 33.5,
+        "pred_pct": 32.5,
+        "abs_pct_diff": 1.0
+      },
+      {
+        "metric_group": "buyer_laptop_size_need",
+        "label": "17_inch_plus",
+        "gt_count": 37,
+        "pred_count": 36,
+        "gt_pct": 18.5,
+        "pred_pct": 18.0,
+        "abs_pct_diff": 0.5
+      },
+      {
+        "metric_group": "buyer_laptop_size_need",
+        "label": "15_6_inch",
+        "gt_count": 9,
+        "pred_count": 9,
+        "gt_pct": 4.5,
+        "pred_pct": 4.5,
+        "abs_pct_diff": 0.0
+      },
+      {
+        "metric_group": "buyer_laptop_size_need",
+        "label": "up_to_15_inch",
+        "gt_count": 18,
+        "pred_count": 16,
+        "gt_pct": 9.0,
+        "pred_pct": 8.0,
+        "abs_pct_diff": 1.0
+      },
+      {
+        "metric_group": "buyer_laptop_size_need",
+        "label": "none",
+        "gt_count": 69,
+        "pred_count": 74,
+        "gt_pct": 34.5,
+        "pred_pct": 37.0,
+        "abs_pct_diff": 2.5
+      }
+    ]
+  }
+}

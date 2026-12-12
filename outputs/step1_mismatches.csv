@@ -1,0 +1,28 @@
+﻿review_id,target_model,product_title,review_title,review_text,step1_abc_label_pred,step1_abc_label_gt,buyer_laptop_size_need_pred,buyer_laptop_size_need_gt,is_16_inch_explicit_pred,is_16_inch_explicit_gt,review_bag_fit_outcome,evidence_note
+S1_011,"Model_B_Large_26L (max 16.0"")",SwissGear SA1923 Noir Satin TSA Friendly ScanSmart Laptop Backpack - Fits Most 15 Inch Laptops and Tablets,BEST backpack! Worth every cent!,"Great backpack for college student. Nicely made, lots of pockets and compartments, Space for up to 16 inch laptop, space for a tablet like an iPad. I highly recommend this to anyone who needs a good backpack for school or traveling.",c,a,none,16_inch,FALSE,TRUE,satisfied,Space for up to 16-inch laptop and tablet
+S1_012,"Model_B_Large_26L (max 16.0"")",Osprey Aphelia Women's Laptop Backpack,Well made,"Well made backpack for your laptop or whatever you chose to use it for. The Osprey Aphelia women's laptop backpack is a streamlined pack with functional features. The front panel organization pocket keeps all your small items handy while the large main compartment has plenty of room for all your essentials. Inside the main compartment is a padded laptop sleeve that fits a 15"" laptop along with a separate padded zippered tablet sleeve. This bag also features discrete side access dual stretch mesh water bottle pockets.",c,a,none,up_to_15_inch,FALSE,FALSE,not_mentioned,Spec-style description notes sleeve fits 15-inch laptop; personal fit unstated.
+S1_015,"Model_A_Standard_20L (max 15.0"")",Case Logic Kilowatt KSB-102 Large Sling Backpack for Pro DSLR and Laptop,A lot of bag to like,"Pros:
+1. Light
+2. Durable
+3. Well thought out and constructed, aesthetically pleasing
+4. Back mesh prevents overheating against your body
+5. Adjustable straps around the chest and waist for extra support and portability
+6. Can hold a DSLR with a 70-200 lens attached, plus 3 or 4 more lenses in the bottom compartment.
+7. Three way access to the bottom compartment, plus customizable padding makes it easily adaptable
+8. Padded lap top sleeve holds a 15"" laptop
+9. Top compartment and side pockets hold tons of extra gear such as memory cards, spare batteries, filters, remotes, lens cloths et al, plus a change of clothes and other personal stuff
+10. Comes with a rain hood that covers the bag and your gear in inclement weather
+11. Can fit on airplanes for travel
+12. Bright orange interior makes it easy to find gear in a hurry
+Cons:
+1. Holds so much stuff that you tend to overpack, and THAT's when it weighs a ton
+2. 9.6 x 8.1 x 16.5 inches sounds much smaller than it actually is.  This bag is pretty big, but then of course it holds lots of stuff.  Too big for everyday toting, but fine for photo shoots.
+3. No compartment on strap for cell phone - not essential, but really handy
+4. One external strap can possibly hold a tripod, but not very securely.
+5. No water bottle pocket, but I guess you can attach one with a carabiner
+6. Nice canvas zipper pulls, but I can see the pull tab breaking off from the slider, as that part is pretty thin.  I wouldn't recommend grabbing the bag by the zipper pulls (if that's all you can reach without getting up.)
+This is now the biggest camera bag of the three that I own, and probably the one I will be using for travel in the future.
+Amanda Richards, January 1, 2013",c,a,none,up_to_15_inch,FALSE,FALSE,not_mentioned,"Notes sleeve holds 15-inch laptop; 16.5 is bag size, fit unstated."
+S1_041,"Model_B_Large_26L (max 16.0"")","ECOSUSI Backpack for Women Briefcase Messenger Laptop Bag Vegan Leather Satchel Work Bags Fits 15.6 inch Laptops, Purple",Keep,"This bag is really beautiful! I suppose the only downside (but also can be an upside) is that it's really big. It says it will fit a 13"" notebook but in reality it can probably fit a 16"" give or take an inch. It is also spacious enough to fit your laptop, books, a mouse, and laptop charger and more. The bag is oversized and makes me feel really small. It's not flexible, it's stiff and durable. I would have preferred a more flexible and smaller bag for school, but if you are looking for a large bag that will keep its shape for professional opportunities, this one is it.",c,a,none,16_inch,FALSE,TRUE,not_mentioned,Estimates bag can probably fit 16-inch notebook; personal laptop size unstated.
+S1_076,"Model_A_Standard_20L (max 15.0"")","Large Backpack for Women, Extra Travel Backpack, 17 inch Laptop Backpack for Women, TSA Water Resistant Travel Big Laptop Backpack, Durable Extra Large Luggage Backpack for Travel Business, Purple",Made in China. Not a lot of padding on the straps.,"This is a fairly simple/generic backpack. It is water resistant, although not waterproof like a dry bag. The straps do not have a lot of padding on them, so if you are going to be hauling this around a lot, this might not be the best option for you. It has a nice number of pockets. USB connector on the exterior. Can hold up to a 17 inch laptop. Though this backpack is listed for college use, of course it can be used by anyone and everyone. They repeat over and over that it is “antitheft”. But they really do not explain why that is the case. For me, this is just another “generic” backpack. It is certainly not high-end, but it works just fine for my needs.
+This backpack is made in China and being sold by Chinese company on Amazon.",c,b,none,17_inch_plus,FALSE,FALSE,satisfied,Reviewer states bag holds up to 17-inch laptop and meets needs
